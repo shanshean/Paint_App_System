@@ -32,6 +32,8 @@ Paint Brush System is a fully functional drawing application that allows users t
 The original code limited brush size to a maximum of 30 pixels. <br>I modified the slider setting so it now ranges from 1 to 100 pixels, giving users more flexibility.<br> Since both the Tkinter canvas and Pillow image use<br> the same brush size value, the saved image always matches exactly what appears on screen
 
 **How it works:**
+The brush size slider was modified to allow values from 1 to 100 pixels instead of the original limit of 30. When the user moves the slider, the  change_brush_size()  function updates the  brush_size  variable instantly. This value is then used when drawing both on the Tkinter canvas and on the saved Pillow image, so the stroke thickness appears exactly the same on screen and in the saved file.
+
 ![Before Code: <br>](Beforebrush.png)<br>
 ![After Code: <br>](Afterbrush.png)<br>
 ![Result: <br>](Sizebrush.png)<br>
@@ -42,6 +44,7 @@ The original  clear_canvas()  function erased the canvas immediately when clic
  
 **How It Works:**
 When the Clear button is clicked, a message box appears with Yes and No options. If the user clicks Yes, the canvas is replaced with a blank white image and the undo stack is cleared. <br>If the user clicks No, the dialog closes and nothing is deleted. This prevents accidental loss of work.<br>
+
 ![Before Code: <br>](Beforeclear.png)<br>
 ![After Code: <br>](Afterclear.png)<br>
 ![Result: <br>](Sizeclear.png)<br>
