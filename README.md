@@ -41,7 +41,7 @@ The original code limited brush size to a maximum of 30 pixels. <br>I modified t
 The original  clear_canvas()  function erased the canvas immediately when clicked. <br>I modified it to display a confirmation dialog before clearing, giving users a chance to cancel the action. <br>I also cleared the undo history so users cannot restore previous drawings after the canvas has been cleared.
  
 **How It Works:**
-When the Clear button is clicked, a message box appears with Yes and No options. If the user clicks Yes, <br>the canvas is replaced with a blank white image and the undo stack is cleared. <br>If the user clicks No, the dialog closes and nothing is deleted. This prevents accidental loss of work.<br>
+When the Clear button is clicked, a message box appears with Yes and No options. If the user clicks Yes, the canvas is replaced with a blank white image and the undo stack is cleared. <br>If the user clicks No, the dialog closes and nothing is deleted. This prevents accidental loss of work.<br>
 ![Before Code: <br>](Beforeclear.png)<br>
 ![After Code: <br>](Afterclear.png)<br>
 ![Result: <br>](Sizeclear.png)<br>
