@@ -47,7 +47,7 @@ When the Clear button is clicked, a message box appears with Yes and No options.
 
 ![Before Code: <br>](Beforeclear.png)<br>
 ![After Code: <br>](Afterclear.png)<br>
-![Result: <br>](Sizeclear.png)<br>
+![Result: <br>](Clear.png)<br>
 
 ## Additional Features Implemented
 
