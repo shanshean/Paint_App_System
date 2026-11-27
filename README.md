@@ -105,6 +105,6 @@ I added six small color buttons that appear directly on the toolbar: black, red,
 - Click any button → drawing color changes immediately
 - No need to open the full color picker
   
-![Added Function Code: <br>](Quickcolorfunction.png)<br>
+![Added Function Code: <br>](Quckcolorfunction.png)<br>
 ![Added Button Code: <br>](Quickcolorbutton.png)<br>
 ![Result: <br>](QuickColor.png)<br>
